@@ -1,0 +1,604 @@
+    <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <title> آکادمی والیبال اکسیژن </title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link rel="shortcut icon" href="images/OXYGEN.jpg" type="image/x-icon">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="fonts/icomoon/style.css">
+
+  <link rel="stylesheet" href="css/bootstrap/bootstrap.css">
+  <link rel="stylesheet" href="css/jquery-ui.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+
+  <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+
+  <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+
+  <link rel="stylesheet" href="css/aos.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+
+</head>
+
+<body>
+
+  <div class="site-wrap">
+
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icon-close2 js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+
+    <header class="site-navbar" role="banner">
+
+      <div class="container">
+        <div class="d-flex align-items-center">
+          <div class="ml-auto">
+            <nav class="site-navigation position-relative text-right" role="navigation">
+              <ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+                <li class="active"><a href="index.html" class="nav-link">خانه</a></li>
+                <li><a href="players.html" class="nav-link">تمرینات</a></li>
+                <li><a href="blog.html" class="nav-link">درباره باشگاه</a></li>
+                <li><a href="blogg.html" class="nav-link">افتخارات باشگاه</a></li>
+                <li><a href="contact.html" class="nav-link">ارتباط با ما</a></li>
+              </ul>
+            </nav>
+
+            <a href="#" class="d-inline-block d-lg-none site-menu-toggle js-menu-toggle text-black float-right text-white"><span
+                class="icon-menu h3 text-white"></span></a>
+          </div>
+          <div class="site-logo">
+            <a href="index.html">
+              <img src="images/logo oxygen.png" alt="Logo" style="width: 130px;">
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </header>
+
+    <div class="hero overlay  hero-honors " style="background-image: url('images/قسمت\ خانه.jpg'); ">
+      <div class="container" style="z-index: 3;">
+        <div class="row align-items-center">
+          <div class="col-lg-5 ml-auto">
+            <h1 class="text-white" style="text-align: start;">آکادمی والیبال اکسیژن</h1>
+            <p>آکادمی والیبال اکسیژن جایی که استعدادهای برتر کشف و پرورش و به قله‌های موفقیت هدایت می‌شوند اگر به دنبال پیشرفت در سطح حرفه‌ای هستید اینجا نقطه آغاز مسیر شماست</p>
+            <div id="date-countdown"></div>
+            <p>
+              <a href="https://balad.ir/p/5D1QFfM7NQwoAd" style="border-radius: 30px;" class="btn btn-primary py-3 px-4 mr-3">لوکیشن باشگاه</a>
+              <a href="https://www.instagram.com/oxygen_vc1?igsh=eGlhd3o4d3d1c2g5" style="border-radius: 30px;" class="btn btn-primary py-3 px-4 mr-3">صفحه رسمی باشگاه</a>
+            </p>  
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <style>
+/* --- بخش تصویر افتخارات --- */
+.hero-honors {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 2rem 2rem;
+  overflow: hidden;
+}
+
+/* فیلتر نیمه‌تیره برای شفافیت عکس */
+.hero-honors::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+ 
+  z-index: 1;
+}
+
+/* متن روی تصویر */
+.text-overlay {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  font-weight: bold;
+ 
+}
+
+.text-overlay h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.text-overlay p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+/* واکنش‌گرا */
+@media (max-width: 992px) {
+  .hero-honors {
+    height: 60vh;
+  }
+  .text-overlay h1 {
+    font-size: 2rem;
+  }
+  .text-overlay p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+}
+@media (max-width: 768px) {
+  .hero-honors {
+    height: 55vh;
+  }
+  .text-overlay h1 {
+    font-size: 1.8rem;
+  }
+  .text-overlay p {
+    font-size: 0.95rem;
+  }
+}
+</style>
+  
+    <div class="latest-news">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6 title-section">
+            <h2 class="heading">
+            <p>              کادر فنی آکادمی والیبال اکسیژن            </p>  
+            </h2>
+          </div>
+          <div class="col-12 ">
+            <div class="custom-nav ">
+              <a  class="js-custom-next-v2 swiper-btn"><span class="icon-keyboard_arrow_right"></span></a>
+
+            <span></span>
+            <a  class="js-custom-prev-v2 swiper-btn"><span class="icon-keyboard_arrow_left"></span></a>
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <swiper-container class="mySwiper text-center"  autoplay-delay="3000" autoplay-disable-on-interaction="false" loop="true">
+          
+          <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+            <div class="post-entry">
+              <a href="#">
+                <img src="images/آقای محمد صحت.jpg" alt="Image" class="img-fluid">
+              </a>
+              <div class="caption">
+                <div class="caption-inner">
+                  <h3 class="mb-3"></h3>
+                  <div class="author d-flex align-items-center">
+                    <div class="img mb-2 mr-3">
+                      <img src="images/OXYGEN.jpg" alt="">
+                    </div>
+                    <div class="main-hoem-slider-text">
+                      <h4>آقای محمد صحت</h4>
+                      <span>آکادمی والیبال اکسیژن<br class="main-br-point"> ( کمک مربی )</span>
+                    </div>
+                  </div>
+                </div>
+              </div> 
+            </div>
+           </swiper-slide>
+           <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+            <div class="post-entry">
+              <a href="#">
+                <img src="images/آقای نیما روحانی.jpg" alt="Image" class="img-fluid">
+              </a>
+              <div class="caption">
+                <div class="caption-inner">
+                  <h3 class="mb-3"></h3>
+                  <div class="author d-flex align-items-center">
+                    <div class="img mb-2 mr-3">
+                      <img src="images/OXYGEN.jpg" alt="">
+                    </div>
+                    <div class="main-hoem-slider-text">
+                      <h4>آقای نیما روحانی</h4>
+                      <span>آکادمی والیبال اکسیژن<br class="main-br-point"> ( کمک مربی )</span>
+                    </div>
+                  </div>
+                </div>
+              </div> 
+            </div>
+           </swiper-slide>
+
+    <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+              <div class="post-entry" >
+                <a href="#">
+                  <img src="images/mohammad jafari.jpg" alt="Image" class="img-fluid object-fit-cover" >
+                </a>
+                <div class="caption">
+                  <div class="caption-inner">
+                    <h3 class="mb-3"></h3>
+                    <div class="author d-flex align-items-center">
+                      <div class="img mb-2 mr-3">
+                        <img src="images/OXYGEN.jpg" alt="">
+                      </div>
+                      <div class="main-hoem-slider-text">
+                        <h4>آقای محمد جعفری</h4>
+                        <span>آکادمی والیبال اکسیژن<br class="main-br-point"> ( مربی بدنسازی  )</span>
+                      </div>
+                    </div>
+                  </div>
+                </div> 
+              </div>
+             </swiper-slide>
+
+             <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+              <div class="post-entry">
+                <a href="#">
+                  <img src="images/آقای امیر تقی پور.jpg" alt="Image" class="img-fluid">
+                </a>
+                <div class="caption">
+                  <div class="caption-inner">
+                    <h3 class="mb-3"></h3>
+                    <div class="author d-flex align-items-center">
+                      <div class="img mb-2 mr-3">
+                        <img src="images/OXYGEN.jpg" alt="">
+                      </div>
+                      <div class="main-hoem-slider-text">
+                        <h4>آقای امیر تقی پور</h4>
+                        <span>آکادمی والیبال اکسیژن<br class="main-br-point"> ( سرمربی )</span>
+                      </div>
+                    </div>
+                  </div>
+                </div> 
+              </div>
+             </swiper-slide>
+            
+         
+
+
+
+            </swiper-container>
+
+
+      </div>
+    </div>
+
+    <div class="site-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6 title-section">
+            <h2 class="heading">
+            <p>تمرینات بدنسازی آکادمی والیبال اکسیژن</p>  
+            </h2>
+          </div>
+          <div class="col-12 text-right">
+            <div class="custom-nav">
+              <a href="#" class="js-custom-next-v2 swiper-btn2"><span class="icon-keyboard_arrow_right"></span></a>
+            <span></span>
+            <a href="#" class="js-custom-prev-v2 swiper-btn2"><span class="icon-keyboard_arrow_left"></span></a>
+            </div>
+          </div>
+        </div>
+
+        
+        <swiper-container class="mySwiper2 text-center"  autoplay-delay="3000" autoplay-disable-on-interaction="false" loop="true">
+          <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+            <div class="item">
+              <div class="video-media">
+                <img src="images/OXYGEN.jpg" alt="Image" class="img-fluid">
+                <a href="https://vimeo.com/139714818" class="d-flex play-button align-items-center" data-fancybox>
+                  <span class="icon mr-3">
+                    <span class="icon-play"></span>
+                  </span>
+                  <div class="caption">
+                    <h3 class="m-0">تمرینات ساعد والیبال و اسپک و پنجه</h3>
+                  </div>
+                </a>
+              </div>
+            </div>
+           </swiper-slide>
+             <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+              <div class="item">
+                <div class="video-media">
+                  <img src="images/OXYGEN.jpg" alt="Image" class="img-fluid">
+                  <a href="https://vimeo.com/139714818" class="d-flex play-button align-items-center" data-fancybox>
+                    <span class="icon mr-3">
+                      <span class="icon-play"></span>
+                    </span>
+                    <div class="caption">
+                      <h3 class="m-0">تمرینات ساعد والیبال و اسپک و پنجه</h3>
+                    </div>
+                  </a>
+                </div>
+              </div>
+             </swiper-slide>
+             <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+              <div class="item">
+                <div class="video-media">
+                  <img src="images/OXYGEN.jpg" alt="Image" class="img-fluid">
+                  <a href="https://vimeo.com/139714818" class="d-flex play-button align-items-center" data-fancybox>
+                    <span class="icon mr-3">
+                      <span class="icon-play"></span>
+                    </span>
+                    <div class="caption">
+                      <h3 class="m-0">تمرینات ساعد والیبال و اسپک و پنجه</h3>
+                    </div>
+                  </a>
+                </div>
+              </div>
+             </swiper-slide>
+             <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+              <div class="item">
+                <div class="video-media">
+                  <img src="images/OXYGEN.jpg" alt="Image" class="img-fluid">
+                  <a href="https://vimeo.com/139714818" class="d-flex play-button align-items-center" data-fancybox>
+                    <span class="icon mr-3">
+                      <span class="icon-play"></span>
+                    </span>
+                    <div class="caption">
+                      <h3 class="m-0">تمرینات ساعد والیبال و اسپک و پنجه</h3>
+                    </div>
+                  </a>
+                </div>
+              </div>
+             </swiper-slide>
+               <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+                <div class="item">
+                  <div class="video-media">
+                    <img src="images/OXYGEN.jpg" alt="Image" class="img-fluid">
+                    <a href="https://vimeo.com/139714818" class="d-flex play-button align-items-center" data-fancybox>
+                      <span class="icon mr-3">
+                        <span class="icon-play"></span>
+                      </span>
+                      <div class="caption">
+                        <h3 class="m-0">تمرینات ساعد والیبال و اسپک و پنجه</h3>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+               </swiper-slide>
+               <swiper-slide aria-label="6 / 10" role="group" style="width: 98.6px; margin-left: 100px;" data-swiper-slide-index="3" class="">
+                <div class="item">
+                  <div class="video-media">
+                    <img src="images/OXYGEN.jpg" alt="Image" class="img-fluid">
+                    <a href="https://vimeo.com/139714818" class="d-flex play-button align-items-center" data-fancybox>
+                      <span class="icon mr-3">
+                        <span class="icon-play"></span>
+                      </span>
+                      <div class="caption">
+                        <h3 class="m-0">تمرینات ساعد والیبال و اسپک و پنجه</h3>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+               </swiper-slide>
+
+            </swiper-container>
+        
+
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-6 title-section">
+          <h2 class="heading">
+            <p>            اهداف آکادمی والیبال اکسیژن             </p>
+          </h2>
+        </div>
+      </div>
+        <div class="col-12 d-flex flex-wrap m-0 p-0">
+          <div class="col-12 col-lg-6 m-0 p-0">
+            <div class="custom-media d-flex">
+              <div class="img ">
+                <!-- <img src="images/img_1.jpg" alt="Image" class="img-fluid"> -->
+                <iframe src="https://lottie.host/embed/973a2e2e-aa49-43cf-b08a-563742c85252/24CC4tP5IK.lottie"></iframe>
+              </div>
+              <div class="text mr-4">
+                <span class="meta"></span>
+                <h3 class="mb-4"><a href="https://www.instagram.com/oxygen_vc1?igsh=eGlhd3o4d3d1c2g5">هدف آکادمی والیبال اکسیژن</a></h3>
+                <p>هدف ما خلق قهرمانان فردا است! جایی که هر بازیکن با تمرین ، انگیزه و عشق به والیبال مهارت‌ها و اعتماد به‌ نفس خود را شکوفا می‌کند و یاد می‌گیرد با هم تیمی‌هایش به بالاترین موفقیت‌ها برسد</p>
+                <p><a href="#"></a></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 m-0 p-0">
+            <div class="custom-media d-flex">
+              <div class="img">
+                <!-- <img src="images/img_3.jpg" alt="Image" class="img-fluid"> -->
+                <iframe src="https://lottie.host/embed/77e99a60-c506-438a-a818-6c94bd1e0b3a/qZHsLKV2IN.lottie"></iframe>
+              </div>
+              <div class="text mr-4">
+                <span class="meta"></span>
+                <h3 class="mb-4"><a href="https://www.instagram.com/oxygen_vc1?igsh=eGlhd3o4d3d1c2g5">کیفیت آکادمی والیبال اکسیژن</a></h3>
+                <p>آکادمی والیبال اکسیژن با داشتن زمین‌های استاندارد ، تجهیزات پیشرفته ، سالن‌های تمرین مجهز و فضای حرفه‌ای ، محیطی کامل برای رشد و پیشرفت بازیکنان فراهم می‌کند</p>
+                <p><a href="#"></a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+
+<br>
+
+
+
+<footer class="footer-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3">
+        <div class="widget mb-3">
+          <h3>دسترسی سریع به صفحات</h3>
+          <ul class="list-unstyled links">
+            <li><a href="index.html"> <i class="bi bi-house-door"></i>  خانه </a></li>
+            <li><a href="players.html"><i class="bi bi-dribbble"></i>   تمرینات</a>    </li>
+            <li><a href="blog.html"> <i class='bx bx-dumbbell'></i>  درباره باشگاه</a>      </li>
+            <li><a href="blogg.html"> <i class="bi bi-trophy-fill"></i>  افتخارات باشگاه</a>      </li>
+            <li><a href="contact.html"> <i class="bi bi-person-lines-fill"></i>  ارتباط با ما</a>   </li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-3">
+        <div class="widget mb-3">
+          <h3>کادر فنی آکادمی والیبال اکسیژن</h3>
+          <ul class="list-unstyled links">
+            <li><a href="https://www.instagram.com/amirtaghipour16?igsh=YXU1ZWg4cW8xdmJp">آقای امیر تقی پور ( سرمربی )</a></li>
+            <li><a href="https://www.instagram.com/jafarifitness?igsh=MWlhcjA5ejhwa3Q4aQ==">آقای محمد جعفری ( مربی بدنسازی )</a></li>
+            <li><a href="https://www.instagram.com/mohammad_sehat_9?igsh=emk1NDdobGpic25w">آقای محمد صحت ( کمک مربی )</a></li>
+            <li><a href="https://www.instagram.com/nimarohani1?igsh=MWxqOHM1eTA5dmJyeg==">آقای نیما روحانی ( کمک مربی )</a></li>
+
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-3">
+        <div class="widget mb-3">
+          <h3>آکادمی والیبال اکسیژن</h3>
+          <ul class="list-unstyled links">
+            <li><a href="https://balad.ir/p/5D1QFfM7NQwoAd">آکادمی والیبال اکسیژن با هدف کشف و پرورش استعداد های والیبال در رده های سنی مختلف فعالیت می کند و با حضور مربیان حرفه ای و آموزش های تخصصی و امکانات مدرن مسیر رشد شما را هموار می کند</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-3">
+        <div class="widget mb-3">
+          <h3>شبکه های اجتماعی</h3>
+          <ul class="list-unstyled links">
+            <li><a href="https://www.instagram.com/oxygen_vc1?igsh=eGlhd3o4d3d1c2g5"><i class="bi bi-instagram"></i>  اینستاگرام</a></li>
+            <li><a href="https://wa.me/9381331049"><i class="bi bi-whatsapp"></i>  واتساپ</a></li>
+            <li><a href="https://t.me/oxygen_volleyball"><i class="bi bi-telegram"></i>  تلگرام</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="row text-center">
+      <div class="col-md-12">
+        <div class=" pt-5">
+          <p>
+            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            
+            <script>
+              
+            </script>طراحی سایت توسط <i 
+              aria-hidden="true"></i><a href="https://www.instagram.com/samin_vip?igsh=MTRhcHhtbmV6NGIxbA==" target="_blank">سامین بازرگانی</a>
+              <a></a>
+            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+
+  </div>
+  <!-- .site-wrap -->
+
+  <script src="js/jquery-3.3.1.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/jquery-ui.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/jquery.countdown.min.js"></script>
+  <script src="js/bootstrap-datepicker.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.fancybox.min.js"></script>
+  <script src="js/jquery.sticky.js"></script>
+  <script src="js/jquery.mb.YTPlayer.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    const swiperEl = document.querySelector('swiper-container')
+    Object.assign(swiperEl, {
+    slidesPerView: 1,
+    spaceBetween: 10,
+    speed: 700,
+     navigation: {
+        nextEl: ".js-custom-prev-v2.swiper-btn",
+        prevEl: ".js-custom-next-v2.swiper-btn",
+      },
+      breakpoints: {
+        1: {
+          slidesPerView: 1,
+          spaceBetween: 5,
+        },
+        768: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+          },
+          992: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+          1200: {
+            slidesPerView: 3,
+            spaceBetween:10,
+          },
+      },
+});
+  </script>
+
+<script>
+  const swiperE2 = document.querySelector('swiper-container.mySwiper2')
+  Object.assign(swiperE2, {
+  slidesPerView: 1,
+  spaceBetween: 10,
+  speed: 700,
+   navigation: {
+      nextEl: ".js-custom-prev-v2.swiper-btn2",
+      prevEl: ".js-custom-next-v2.swiper-btn2",
+    },
+    breakpoints: {
+      1: {
+        slidesPerView: 1,
+        spaceBetween: 5,
+      },
+      768: {
+          slidesPerView: 2,
+          spaceBetween: 10,
+        },
+        992: {
+          slidesPerView: 3,
+          spaceBetween: 10,
+        },
+        1200: {
+          slidesPerView: 3,
+          spaceBetween:10,
+        },
+    },
+});
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+
+</body>
+
+</html>
